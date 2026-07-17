@@ -5,6 +5,11 @@
 AI LinkedIn Post Generator is a Generative AI application that creates professional LinkedIn posts using a Large Language Model (LLM). Users can enter project details, choose a writing tone, and generate polished LinkedIn posts instantly through an interactive Gradio interface.
 
 The application leverages **LangChain**, **Groq**, and **Llama 3.3 70B** to produce engaging, well-structured content suitable for professional networking.
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![LangChain](https://img.shields.io/badge/LangChain-Framework-green)
+![Groq](https://img.shields.io/badge/Groq-LLM-orange)
+![Gradio](https://img.shields.io/badge/Gradio-UI-red)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ---
 
